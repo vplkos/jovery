@@ -1,0 +1,9 @@
+#!name=LocalDevVPN
+#!desc=替代 LocalDevVPN：把 10.7.0.1 反射回本机，供 Zeus / SideStore 自签续签（需开增强模式）
+#!system=ios
+
+[General]
+tun-included-routes = %INSERT% 10.7.0.1/32
+
+[IP Rewrite]
+10.7.0.1 = reflect
