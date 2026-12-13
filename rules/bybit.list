@@ -1,0 +1,17 @@
+# Bybit App 全套域名（2026-12-13 实测抓取）
+DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bycsi.com
+DOMAIN-SUFFIX,ng-dex.com
+DOMAIN-SUFFIX,bybit.biz
+DOMAIN-SUFFIX,bybitx.global
+DOMAIN-SUFFIX,byd3c3.com
+DOMAIN-SUFFIX,byabcde.com
+DOMAIN-SUFFIX,byapps.net
+DOMAIN-SUFFIX,bybdc6.com
+DOMAIN-SUFFIX,geetest.com
+DOMAIN-SUFFIX,wsot2022.com
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
+DOMAIN-SUFFIX,appsflyersdk.com
+IP-CIDR,43.154.61.67/32,no-resolve
+IP-CIDR,43.135.121.179/32,no-resolve
