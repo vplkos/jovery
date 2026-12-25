@@ -2,14 +2,15 @@
 # AUTHOR: vplkos
 # REPO: https://github.com/vplkos/jovery
 # UPDATED: 2026-12-25
-# DOMAIN-SUFFIX: 44
-# TOTAL: 44
+# DOMAIN-SUFFIX: 45
+# TOTAL: 45
 # 说明: 自有精选表，仅收抖音/字节跳动国内服务域名后缀，供 Surge RULE-SET 直连引用。
 # 不含 TikTok、CapCut、Coze 等海外服务域名；随机第三方 SDK 域名不在收录范围。
 
 DOMAIN-SUFFIX,amemv.cn
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,amemv.net
+DOMAIN-SUFFIX,bdurl.net
 DOMAIN-SUFFIX,bytecdn.cn
 DOMAIN-SUFFIX,byted-static.com
 DOMAIN-SUFFIX,bytedance.com
